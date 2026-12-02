@@ -1,7 +1,4 @@
 
-Sai Teja <tejasai1605@gmail.com>
-1:17 PM (5 minutes ago)
-to me
 
 # Telco Customer Churn Analysis (Python & Power BI)
 
